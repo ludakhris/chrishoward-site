@@ -487,6 +487,8 @@
   }
   footer a { color: var(--muted); text-decoration: none; }
   footer a:hover { color: var(--amber); }
+  footer .status { display: block; width: 250px; height: 30px; border: 0; margin: -7px 0; opacity: .7; transition: opacity .18s; }
+  footer .status:hover { opacity: 1; }
 
   /* ── motion ── */
   .hero { animation: rise .6s ease .08s both; }
@@ -751,6 +753,7 @@
 
     <footer>
       <span>© <span id="yr"></span> Chris Howard</span>
+      <iframe class="status" src="https://status.chrishoward.fyi/badge?theme=dark" width="250" height="30" frameborder="0" scrolling="no" style="color-scheme: normal" title="Service status" loading="lazy"></iframe>
       <a href="https://chrishoward.gives">// philanthropy → chrishoward.gives</a>
     </footer>
 
